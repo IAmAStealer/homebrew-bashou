@@ -2,8 +2,8 @@
 class Bashou < Formula
   desc "Pet in your terminal that grows as you learn bash (psst: bashou pony hay)"
   homepage "https://github.com/IAmAStealer/Bashou"
-  url "https://github.com/IAmAStealer/Bashou/releases/download/v0.13.0/bashou-0.13.0.tar.gz"
-  sha256 "5b2334591fe165a3f2c749f31990127743cffff01870ee60c9f73f95ddfff787"
+  url "https://github.com/IAmAStealer/Bashou/releases/download/v0.13.1/bashou-0.13.1.tar.gz"
+  sha256 "e48749f5143cf73a69010d6c95487ba17c9141798847285380a4d16bc309f582"
   license "MIT"
 
   depends_on "python@3.15"
